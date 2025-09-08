@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enhanced Form - Rosemary Chomba</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 20px;
+      background: #f9f9f9;
+    }
+    header, nav, main, section, footer {
+      margin-bottom: 20px;
+      padding: 15px;
+      border-radius: 8px;
+      background: white;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    nav a {
+      margin-right: 15px;
+      text-decoration: none;
+      color: rgb(125, 7, 23);
+    }
+    h1, h2 {
+      color: rgb(139, 3, 3);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 10px 0;
+    }
+    table, th, td {
+      border: 1px solid #666;
+    }
+    th, td {
+      padding: 10px;
+      text-align: left;
+    }
+    form {
+      display: grid;
+      gap: 12px;
+    }
+    fieldset {
+      border: 1px solid #aaa;
+      padding: 10px;
+      border-radius: 6px;
+    }
+    legend {
+      font-weight: bold;
+      color: rgb(147, 47, 56);
+    }
+    label {
+      display: block;
+      margin-bottom: 6px;
+    }
+    input, select, textarea, button {
+      width: 100%;
+      padding: 8px;
+      border: 1px solid #ecece7;
+      border-radius: 5px;
+    }
+    button {
+      background: darkslateblue;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background: indigo;
+    }
+    figure {
+      margin: 15px 0;
+      text-align: center;
+    }
+    figcaption {
+      font-size: 14px;
+      color: #e7e9e3;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Enhanced Form Project</h1>
+    <p>Created by <strong>Rosemary Chomba</strong></p>
+  </header>
+
+  <nav>
+    <a href="#lists">Lists</a>
+    <a href="#table">Table</a>
+    <a href="#media">Media</a>
+    <a href="#form">Form</a>
+  </nav>
+
+  <main>
+    <!-- Lists Section -->
+    <section id="lists">
+      <h2>Lists Example</h2>
+      <p>Here are some sample lists:</p>
+      <h3>Unordered List</h3>
+      <ul>
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+      </ul>
+
+      <h3>Ordered List</h3>
+      <ol>
+        <li>Register for workshop</li>
+        <li>Attend sessions</li>
+        <li>Complete project</li>
+      </ol>
+    </section>
+
+    <!-- Table Section -->
+    <section id="table">
+      <h2>Sample Table</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Day</th>
+            <th>Activity</th>
+            <th>Trainer</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Monday</td>
+            <td>Introduction to HTML</td>
+            <td>Rosemary Chomba</td>
+          </tr>
+          <tr>
+            <td>Tuesday</td>
+            <td>CSS Styling</td>
+            <td>Francis Xavier</td>
+          </tr>
+          <tr>
+            <td>Wednesday</td>
+            <td>JavaScript Basics</td>
+            <td>Joseph Waiganjo</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Media Section -->
+    <section id="media">
+      <h2>Media Samples</h2>
+      <figure>
+        <img src="https://via.placeholder.com/200" alt="Sample image" width="200">
+        </figure>
+
+      <figure>
+        <audio controls>
+          <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+          Your browser does not support audio.
+        </audio>
+      </figure>
+
+      <figure>
+        <video controls width="300">
+          <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+          
+          Your browser does not support video.
+        </video>
+        <figcaption>Video presentation by Rosemary Chomba</figcaption>
+      </figure>
+    </section>
+
+    <!-- Form Section -->
+    <section id="form">
+      <h2>Registration Form</h2>
+      <form>
+        <fieldset>
+          <legend>Personal Info</legend>
+          <label for="name">Full Name*</label>
+          <input type="text" id="name" name="name" placeholder="Rosemary Chomba" required autocomplete="name">
+
+          <label for="email">Email*</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email">
+
+          <label for="phone">Phone*</label>
+          <input type="tel" id="phone" name="phone" placeholder="07xx123456" pattern="^0\\d{9}$" required>
+        </fieldset>
+
+        <fieldset>
+          <legend>Preferences</legend>
+          <label for="password">Password*</label>
+          <input type="password" id="password" name="password" minlength="8" required>
+
+          <label for="country">Country*</label>
+          <select id="country" name="country" required>
+            <option value="">--Select--</option>
+            <option value="KE">Kenya</option>
+            <option value="UG">Uganda</option>
+            <option value="UG">Uganda</option>
+            <option value="TZ">Tanzania</option>
+            <option value="NG">Nigeria</option>
+            <option value="SA">South Africa</option> 
+            <option value="Country">Others</option>  
+          </select>
+
+          <label for="color">Favorite Color</label>
+          <input type="color" id="color" name="color">
+
+          <label for="date">Preferred Date*</label>
+          <input type="date" id="date" name="date" required>
+
+          <label for="file">Upload File</label>
+          <input type="file" id="file" name="file">
+
+          <label for="notes">Notes</label>
+          <textarea id="notes" name="notes" placeholder="Write something..."></textarea>
+        </fieldset>
+
+        <fieldset>
+          <legend>Confirmation</legend>
+          <label><input type="checkbox" required> I agree to the terms*</label>
+        </fieldset>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Rosemary Chomba. All rights reserved.</p>
+  </footer>
+</body>
+</html>
